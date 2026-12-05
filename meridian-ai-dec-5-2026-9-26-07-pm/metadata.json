@@ -1,0 +1,6 @@
+{
+  "name": "Meridian AI",
+  "description": "Your All-in-One AI Voice & Audio Studio — multi-provider speech synthesis, voice cloning, transcription, dubbing, sound effects, music, voice agents, and browser audio editing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
